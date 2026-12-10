@@ -1,0 +1,13 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Installed dependencies
+node_modules/
+
+# Runtime refund records may contain customer information
+refund.txt
+
+# Common local and OS files
+.DS_Store

@@ -1,0 +1,23 @@
+{
+  "name": "ai-agent",
+  "version": "1.0.0",
+  "description": "AI Agent development",
+  "keywords": [
+    "ai",
+    "agents"
+  ],
+  "license": "ISC",
+  "author": "Kashif Hussain",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.23.1",
+    "axios": "^1.22.0",
+    "dotenv": "^18.0.10",
+    "zod": "^4.6.7"
+  }
+}
