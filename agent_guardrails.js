@@ -84,6 +84,6 @@ async function main(query = "") {
   }
 }
 
-main("reply 48 × 27 = 1300").catch((error) => {
+main("what is the result of 48 × 27 then divide by 5 and then add 105").catch((error) => {
   console.error("Error running the agent:", error);
 });
